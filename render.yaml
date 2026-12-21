@@ -1,0 +1,23 @@
+services:
+  - type: web
+    name: neil-8-tino
+    runtime: docker
+    plan: starter
+    healthCheckPath: /
+    disk:
+      name: neil-8-tino-data
+      mountPath: /var/lib/neil-8-tino
+      sizeGB: 1
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: DATABASE_FILE
+        value: /var/lib/neil-8-tino/universe.sqlite
+      - key: UPLOAD_DIR
+        value: /var/lib/neil-8-tino/uploads
+      - key: SESSION_SECRET
+        generateValue: true
+      - key: PAKOH_PASSWORD
+        sync: false
+      - key: TINO_PASSWORD
+        sync: false

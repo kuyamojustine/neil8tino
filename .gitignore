@@ -1,0 +1,7 @@
+node_modules/
+.env
+/data/
+/storage/uploads/
+/public/music/our-song.mp3
+/public/music/Pag-ibig ng Ikaw at Ako - Earl Agustin (Visualizer).mp3
+*.log

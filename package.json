@@ -1,0 +1,23 @@
+{
+  "name": "neil-8-tino",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A private shared memory space for Pakoh and Tino.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon --ignore \"public/music/**\" --ignore \"storage/**\" --ignore \"data/**\" server.js",
+    "check": "node --check server.js && node --check src/db.js && node --check src/auth.js && node --check src/session-store.js && node --check src/routes/api.js && node --check public/app.js"
+  },
+  "engines": { "node": ">=22.13" },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "express-rate-limit": "^7.5.0",
+    "express-session": "^1.18.1",
+    "helmet": "^8.0.0",
+    "multer": "^2.0.2"
+  },
+  "devDependencies": { "nodemon": "^3.1.9" }
+}
